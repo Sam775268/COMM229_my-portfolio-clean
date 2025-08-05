@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import '../styles/Home.css';
 
 function Home() {
+  console.log("✅ Home component is rendering!");
   return (
     <div className="home-container">
       <h1>Welcome to My Portfolio</h1>
